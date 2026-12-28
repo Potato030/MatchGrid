@@ -6,7 +6,7 @@
 
 Android 8.0+ · 한국어 / English
 
-### [매치그리드 1.8.6 다운로드](https://potato030.github.io/MatchGrid/MatchGrid-35.apk)
+### [매치그리드 1.9.0 다운로드](https://potato030.github.io/MatchGrid/MatchGrid-36.apk)
 
 </div>
 
@@ -14,8 +14,9 @@ Android 8.0+ · 한국어 / English
 
 ## 주요 기능
 
-- **경기 캘린더** — 팔로우한 팀·리그의 경기만 월간 달력에 표시합니다.
-- **홈 화면 위젯** — 앱을 열지 않고도 월간 일정을 확인합니다.
+- **경기 캘린더** — 팔로우한 팀과 리그의 일정을 월간·주간으로 볼 수 있습니다.
+- **주간 매치 카드** — NBA는 동·서부 순위와 승패를, 축구는 순위와 승점, 승무패를 팀별로 보여줍니다.
+- **홈 화면 위젯** — 설정에서 미리 보고 홈 화면에서 원하는 날짜를 바로 엽니다.
 - **팀·경기 검색** — 한국어 별칭이나 약어로 팀과 경기를 찾습니다.
 - **자동 동기화** — 약 6시간마다 일정을 갱신합니다.
 - **경기 알림** — 경기 시작 10·30·60분 전에 알려드립니다.
@@ -34,29 +35,36 @@ Android 8.0+ · 한국어 / English
 ## 시작하기
 
 1. 위 APK를 설치합니다.
-2. **설정 → 리그 추가**에서 관심 팀을 선택합니다.
+2. **설정 → 리그 추가**에서 관심 리그나 팀을 선택합니다. 처음에는 달력이 비어 있습니다.
 3. 홈 화면 빈 곳을 길게 눌러 **위젯 → 매치그리드**를 추가합니다.
+
+월간 달력을 위로 쓸어 올리면 **주간 보기**가 열립니다. 경기 목록에서 한 경기를 누르면 위쪽 카드가 바뀌고, 카드를 누르면 상세 정보를 볼 수 있습니다.
+
+NBA 정규 시즌, 프리미어리그, 챔피언스리그 리그 페이즈에서 양 팀의 순위를 비교할 수 있습니다. 과거 경기에도 카드에 적힌 확인일 기준의 같은 시즌 순위를 보여줍니다. 한쪽이라도 기록이 없거나 마지막 확인 후 48시간이 지나면 순위와 전적은 숨깁니다.
 
 경기 알림은 **설정 → 알람 → 메시지 알림**에서 켤 수 있습니다.
 
 ## 업데이트
 
-### v1.8.6
+기존 사용자는 **설정 → 일반 설정 → 업데이트 확인**에서 앱을 삭제하지 않고 업데이트할 수 있습니다. 기존 일정의 순위는 다음 동기화가 완료되면 표시됩니다.
 
-SHA-256: `e71c83c55c44cc903d91536af94e711be79ba71670362fae60af4055dd382960`
+### v1.9.0
 
-- 축구·NBA 팀 로고가 바로 표시되도록 개선
-- F1 세션별(연습·퀄리파잉·레이스) 표시 설정
-- 설정 화면을 묶음형 메뉴로 정리하고 팝업을 상세 화면으로 변경
-- 일정 동기화 상태를 색상 점으로 표시
-- 앱 정보 화면에 출처·라이선스 정리
-- 달력에서 동기화 안내 문구 제거
+- 주간 보기에서 양 팀의 로고와 전적, 순위를 나란히 볼 수 있습니다.
+- **설정 → 달력 보기**에서 주간 보기, 월간 달력, 달력 펼침 중 기본 화면을 고를 수 있습니다.
+- 리그와 팀 선택 화면을 종목별로 정리하고 LoL·발로란트에 권역별 팔로우와 한글 팀 검색을 추가했습니다.
+- 요일 줄과 빈 공간에서 달력을 넘길 때 드래그가 끊기던 문제를 고쳤습니다.
+- 기기 시간대가 바뀌거나 위젯에서 날짜를 열 때 해당 날짜의 일정이 정확히 표시되도록 고쳤습니다.
+- 업데이트 파일의 서명·버전·해시와 배포용 빌드 설정 검사를 강화했습니다.
+
+SHA-256 `66f7ff1f22ccd71a5130ea95d0576cd373ac6c20dab8bef3b64200ec0342a3ff`
 
 <details>
 <summary>이전 버전</summary>
 
 | 버전 | 변경 내역 |
 | --- | --- |
+| [1.8.6](https://potato030.github.io/MatchGrid/archive/MatchGrid-35.apk) | 축구·NBA 팀 로고 즉시 표시, F1 세션 선택, 설정 화면과 동기화 상태 표시 개선 |
 | [1.8.5](https://potato030.github.io/MatchGrid/archive/MatchGrid-34.apk) | 달력 넘김 개선, 연속 스와이프, 설정 문구 간소화 |
 | [1.8.4](https://potato030.github.io/MatchGrid/archive/MatchGrid-33.apk) | 내부 코드 정리 (동작 변화 없음) |
 | [1.8.3](https://potato030.github.io/MatchGrid/archive/MatchGrid-32.apk) | 달력 접근성, 영어 단수·복수 표기 개선 |
@@ -99,6 +107,7 @@ SHA-256: `e71c83c55c44cc903d91536af94e711be79ba71670362fae60af4055dd382960`
 <details>
 <summary>⚽ 프리미어리그</summary>
 
+- [ESPN 순위·승점·승무패](https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings)
 - 일정·최종 점수: [ESPN](https://www.espn.com/) (종료가 확인된 결과만 표시)
 - 팀 정보·로고: [ESPN](https://www.espn.com/)
 - 팀 검색용 별칭·약어 참고: [맨유 한국어 공식 사이트](https://www.manutd.com/ko/help/club-contacts) · [맨시티 한국어 공식 사이트](https://kr.mancity.com/news) · [프리미어리그 공식 경기 약어](https://fantasy.premierleague.com/fixtures/fdr)
@@ -108,6 +117,7 @@ SHA-256: `e71c83c55c44cc903d91536af94e711be79ba71670362fae60af4055dd382960`
 <details>
 <summary>⚽ UEFA 챔피언스리그</summary>
 
+- [ESPN 리그 페이즈 순위·승점·승무패](https://site.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings)
 - 일정·최종 점수: [ESPN](https://www.espn.com/) (종료가 확인된 결과만 표시)
 - 팀 정보·로고: [ESPN](https://www.espn.com/)
 
@@ -116,6 +126,7 @@ SHA-256: `e71c83c55c44cc903d91536af94e711be79ba71670362fae60af4055dd382960`
 <details>
 <summary>🏀 NBA</summary>
 
+- [ESPN 콘퍼런스 순위·승패](https://site.api.espn.com/apis/v2/sports/basketball/nba/standings)
 - 일정·최종 점수: [ESPN](https://www.espn.com/) (종료가 확인된 결과만 표시)
 - 팀 정보·로고: [ESPN](https://www.espn.com/)
 - 팀·컨퍼런스·약어: [NBA 팀·컨퍼런스](https://www.nba.com/news/about) · [NBA 공식 팀 약어](https://www.nba.com/team/1610612744/warriors)
