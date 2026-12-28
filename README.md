@@ -6,7 +6,7 @@
 
 Android 8.0+ · 한국어 / English
 
-### [매치그리드 1.9.1 다운로드](https://potato030.github.io/MatchGrid/MatchGrid-37.apk)
+### [매치그리드 1.9.2 다운로드](https://potato030.github.io/MatchGrid/MatchGrid-38.apk)
 
 </div>
 
@@ -46,49 +46,50 @@ NBA 정규 시즌, 프리미어리그, 챔피언스리그 리그 페이즈에서
 
 ## 업데이트
 
-기존 사용자는 **설정 → 일반 설정 → 업데이트 확인**에서 앱을 삭제하지 않고 업데이트할 수 있습니다. 기존 일정의 순위는 다음 동기화가 완료되면 표시됩니다.
+**1.9.1에서 업데이트하려면** 설정 → 일반 설정 → **업데이트 확인**을 누르세요. 기존 앱을 삭제하지 않고 설치하면 팔로우와 설정이 유지됩니다.
 
-### v1.9.1
+### v1.9.2
 
-- 월간 보기에서 경기 행이나 빈 공간을 위로 밀어도 선택한 날짜의 주간 보기가 열립니다.
-- 토트넘 로고 뒤에 약칭이 겹치던 문제를 고쳤습니다. 샌안토니오·필라델피아·휴스턴을 포함한 팀 로고의 위치와 여백을 조정했습니다.
-- 상대가 정해지지 않은 경기는 한국어와 영어 모두 **TBD**로 표시합니다. 주간 카드와 경기 상세에는 확정 팀의 로고와 미정 팀의 실루엣이 나란히 보입니다.
+- **설치 후 자동 동기화** · 업데이트 후 네트워크에 연결되면 팔로우한 경기와 순위를 갱신합니다. 이전 일정에 빠져 있던 NBA·프리미어리그·챔피언스리그 순위도 다시 불러옵니다.
+- **새 버전 알림** · 1.9.2부터 앱을 열 때 새 버전이 있으면 알려드립니다. **일주일 동안 보지 않기**를 체크하고 **나중에**를 누르면 7일 동안 안내가 표시되지 않습니다. 설정에서 언제든 직접 확인할 수 있습니다.
+- **작은 화면 개선** · 플립 커버처럼 작고 정사각형에 가까운 화면에서 펼친 달력의 경기 수와 주간 카드의 순위·전적이 잘리지 않도록 조정했습니다.
 
-SHA-256 `3a393742bd8c737e60024b3aeda3d3e1c7aa715157c7c3b0a9dfbe7a12134f5d`
+SHA-256 `da63c27cd4b90d780823308a0254c26171e17c0580d1600fa097b48e90cb2969`
 
 <details>
 <summary>이전 버전</summary>
 
 | 버전 | 변경 내역 |
 | --- | --- |
+| [1.9.1](https://potato030.github.io/MatchGrid/archive/MatchGrid-37.apk) | 월간 경기 목록에서 위로 밀어 주간 보기 열기, 팀 로고 여백 및 토트넘 약칭 중복 수정, 상대 미정 시 TBD와 실루엣 표시 |
 | [1.9.0](https://potato030.github.io/MatchGrid/archive/MatchGrid-36.apk) | 전적과 순위가 보이는 주간 매치 카드, 달력 기본 화면 선택, e스포츠 권역별 팔로우와 한글 검색, 시간대·위젯·업데이트 검증 개선 |
-| [1.8.6](https://potato030.github.io/MatchGrid/archive/MatchGrid-35.apk) | 축구·NBA 팀 로고 즉시 표시, F1 세션 선택, 설정 화면과 동기화 상태 표시 개선 |
-| [1.8.5](https://potato030.github.io/MatchGrid/archive/MatchGrid-34.apk) | 달력 넘김 개선, 연속 스와이프, 설정 문구 간소화 |
-| [1.8.4](https://potato030.github.io/MatchGrid/archive/MatchGrid-33.apk) | 내부 코드 정리 (동작 변화 없음) |
-| [1.8.3](https://potato030.github.io/MatchGrid/archive/MatchGrid-32.apk) | 달력 접근성, 영어 단수·복수 표기 개선 |
-| [1.8.2](https://potato030.github.io/MatchGrid/archive/MatchGrid-31.apk) | 저장 데이터 복구, 구형 Android 검색 호환성 개선 |
-| [1.8.1](https://potato030.github.io/MatchGrid/archive/MatchGrid-30.apk) | 축구 팀 로고 표시 오류 수정 |
-| [1.8.0](https://potato030.github.io/MatchGrid/archive/MatchGrid-29.apk) | 관심 팀 일정만 조회, 실패한 항목만 재시도 |
-| [1.7.1](https://potato030.github.io/MatchGrid/archive/MatchGrid-28.apk) | VAL 결과 자동 조회 중단 |
-| [1.7.0](https://potato030.github.io/MatchGrid/archive/MatchGrid-27.apk) | 최종 점수 표시, 플레이인 팀 권역 정리 |
-| [1.6.0](https://potato030.github.io/MatchGrid/archive/MatchGrid-26.apk) | NBA 동·서부 필터, 별칭·약어 검색 |
-| [1.5.1](https://potato030.github.io/MatchGrid/archive/MatchGrid-25.apk) | 달력·위젯 경기명 한 줄 표시 |
-| [1.5.0](https://potato030.github.io/MatchGrid/archive/MatchGrid-24.apk) | 경기 검색, 테마, 선택한 팀 필터 |
-| [1.4.16](https://potato030.github.io/MatchGrid/archive/MatchGrid-23.apk) | e스포츠 권역별 접기, 공식 팀 로고 |
-| [1.4.15](https://potato030.github.io/MatchGrid/archive/MatchGrid-22.apk) | 시간대 자동·수동 전환 |
-| [1.4.14](https://potato030.github.io/MatchGrid/archive/MatchGrid-21.apk) | 리그·팀 선택 메뉴, 시간대 목록 |
-| [1.4.13](https://potato030.github.io/MatchGrid/archive/MatchGrid-20.apk) | 경기 시작 전 알림, 동기화 상태 표시 |
-| [1.4.12](https://potato030.github.io/MatchGrid/archive/MatchGrid-19.apk) | 경기 박스·로고·아이콘 디자인 개선 |
-| [1.4.11](https://potato030.github.io/MatchGrid/archive/MatchGrid-18.apk) | 스와이프 인식 조정 |
-| [1.4.10](https://potato030.github.io/MatchGrid/archive/MatchGrid-17.apk) | 짧은 스와이프 인식 개선 |
-| [1.4.9](https://potato030.github.io/MatchGrid/archive/MatchGrid-16.apk) | 달력 전환 끊김 개선 |
-| [1.4.8](https://potato030.github.io/MatchGrid/archive/MatchGrid-15.apk) | 달력 펼치기·접기, NBA 3글자 약어 |
-| [1.4.7](https://potato030.github.io/MatchGrid/archive/MatchGrid-14.apk) | 이전·다음 달 날짜를 눌러 이동 |
-| [1.4.6](https://potato030.github.io/MatchGrid/archive/MatchGrid-13.apk) | 요일 구분선 표시 오류 수정 |
-| [1.4.5](https://potato030.github.io/MatchGrid/archive/MatchGrid-12.apk) | 달력과 일정 목록 분리 |
-| [1.4.4](https://potato030.github.io/MatchGrid/archive/MatchGrid-11.apk) | 설치 화면에 버전 표시 |
-| [1.4.3](https://potato030.github.io/MatchGrid/archive/MatchGrid-10.apk) | 앱·위젯 시간대 선택 |
-| [1.4.2](https://potato030.github.io/MatchGrid/archive/MatchGrid-9.apk) | 일정 출처 고정, 수동 동기화 |
+| 1.8.6 | 축구·NBA 팀 로고 즉시 표시, F1 세션 선택, 설정 화면과 동기화 상태 표시 개선 |
+| 1.8.5 | 달력 넘김 개선, 연속 스와이프, 설정 문구 간소화 |
+| 1.8.4 | 내부 코드 정리 (동작 변화 없음) |
+| 1.8.3 | 달력 접근성, 영어 단수·복수 표기 개선 |
+| 1.8.2 | 저장 데이터 복구, 구형 Android 검색 호환성 개선 |
+| 1.8.1 | 축구 팀 로고 표시 오류 수정 |
+| 1.8.0 | 관심 팀 일정만 조회, 실패한 항목만 재시도 |
+| 1.7.1 | VAL 결과 자동 조회 중단 |
+| 1.7.0 | 최종 점수 표시, 플레이인 팀 권역 정리 |
+| 1.6.0 | NBA 동·서부 필터, 별칭·약어 검색 |
+| 1.5.1 | 달력·위젯 경기명 한 줄 표시 |
+| 1.5.0 | 경기 검색, 테마, 선택한 팀 필터 |
+| 1.4.16 | e스포츠 권역별 접기, 공식 팀 로고 |
+| 1.4.15 | 시간대 자동·수동 전환 |
+| 1.4.14 | 리그·팀 선택 메뉴, 시간대 목록 |
+| 1.4.13 | 경기 시작 전 알림, 동기화 상태 표시 |
+| 1.4.12 | 경기 박스·로고·아이콘 디자인 개선 |
+| 1.4.11 | 스와이프 인식 조정 |
+| 1.4.10 | 짧은 스와이프 인식 개선 |
+| 1.4.9 | 달력 전환 끊김 개선 |
+| 1.4.8 | 달력 펼치기·접기, NBA 3글자 약어 |
+| 1.4.7 | 이전·다음 달 날짜를 눌러 이동 |
+| 1.4.6 | 요일 구분선 표시 오류 수정 |
+| 1.4.5 | 달력과 일정 목록 분리 |
+| 1.4.4 | 설치 화면에 버전 표시 |
+| 1.4.3 | 앱·위젯 시간대 선택 |
+| 1.4.2 | 일정 출처 고정, 수동 동기화 |
 | 1.4 | 앱 내 업데이트 확인 |
 | 1.3.2 | 날짜 선택 시 달력 유지 |
 | 1.3.1 | 월 경계 날짜 선택 개선 |
